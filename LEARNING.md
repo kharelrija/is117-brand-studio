@@ -34,6 +34,8 @@ AI-assisted project record, not a transcript or grade. This file is public, so t
 - On December 7, an AI coach helped draft persona descriptions, brand messaging, visual direction ideas, logo concepts, and the first branded pages. The student reviewed and approved the decisions above.
 - On December 9, Claude (Anthropic) helped the learner recover unpushed work, diagnose the failing test, offer persuasion options the learner chose from, record the learner's observations in SPEC.md, open the PR in the correct repository, and publish to GitHub Pages.
 
-## Still pending
+## References
 
-- Add real reference links for the Modernist and Postmodernist previews.
+- Modernist: Swiss Style / International Typographic Style (Poster House; Swiss National Library).
+- Postmodernist: the Memphis Group (Vitra Design Museum).
+- Claude found these sources; the learner chose the pairing. Links and annotations are in SPEC.md.
