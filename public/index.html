@@ -5,135 +5,176 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="An unfinished, neutral T-shirt storefront for the IS117 Brand Studio. Build a brand through deliberate, visible design choices."
+      content="EVERTHREAD — Thoughtful, timeless everyday essentials with clear and honest product information."
     />
-    <title>Your Brand — neutral storefront starter</title>
+    <title>EVERTHREAD — Everyday Essentials</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
     <script src="shop.js" defer></script>
   </head>
+
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <aside class="starter-notice" aria-label="Starter information">
-      <span
-        ><strong>Unfinished by design.</strong> This is a neutral teaching
-        starter. Replace its identity after your brand decisions.</span
-      >
-      <a href="studio.html"
-        >Enter the studio <span aria-hidden="true">↗</span></a
-      >
+
+    <aside class="starter-notice" aria-label="Brand message">
+      <span>
+        <strong>EVERTHREAD.</strong>
+        Less noise. More meaning. Everyday essentials made simple.
+      </span>
+      <a href="styleguide.html">
+        Explore our identity <span aria-hidden="true">↗</span>
+      </a>
     </aside>
+
     <header class="site-header wrap">
       <a
         class="brand-link"
         href="index.html"
-        aria-label="Your Brand storefront home"
-        ><img
+        aria-label="EVERTHREAD storefront home"
+      >
+        <img
           class="wordmark"
           src="assets/wordmark.svg"
-          alt="Neutral starter wordmark"
-          width="175"
-          height="26"
-      /></a>
+          alt="EVERTHREAD"
+          width="210"
+          height="31"
+        />
+      </a>
+
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Shop</a>
         <a class="nav-link" href="styleguide.html">Style guide</a>
-        <a class="nav-link" href="studio.html"
-          >Studio <span aria-hidden="true">↗</span></a
-        >
+        <a class="nav-link" href="studio.html">
+          Studio <span aria-hidden="true">↗</span>
+        </a>
       </nav>
-      <a class="bag-link" href="#demo-bag" aria-label="View demo bag"
-        >Demo bag <span id="bag-count" class="bag-count">0</span></a
-      >
+
+      <a class="bag-link" href="#demo-bag" aria-label="View demo bag">
+        Demo bag <span id="bag-count" class="bag-count">0</span>
+      </a>
     </header>
 
     <main id="main">
       <section class="product-section wrap" aria-labelledby="product-title">
         <div class="product-visual">
           <div class="visual-label">
-            <span>001 / The starting point</span><span>Unbranded</span>
+            <span>001 / The everyday essential</span>
+            <span>EVERTHREAD</span>
           </div>
+
           <img
             class="shirt-image"
             src="assets/white-shirt.svg"
-            alt="Plain white, unbranded short-sleeved T-shirt"
+            alt="White short-sleeved T-shirt"
             width="800"
             height="880"
             fetchpriority="high"
           />
+
           <div class="image-caption">
-            <span>One product. Room for your point of view.</span
-            ><span aria-hidden="true">↙</span>
+            <span>Thoughtful design. Everyday simplicity.</span>
+            <span aria-hidden="true">↙</span>
           </div>
         </div>
+
         <div class="product-information">
           <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> Neutral product
-            / demo only
+            <span class="status-dot" aria-hidden="true"></span>
+            EVERTHREAD / Everyday collection
           </p>
-          <h1 id="product-title">The white<br />T-shirt.</h1>
-          <p class="product-intro">A plain shirt. A place to begin.</p>
+
+          <h1 id="product-title">The Everyday<br />Tee.</h1>
+
+          <p class="product-intro">Less noise. More meaning.</p>
+
           <p class="muted product-description">
-            This starter has a working product page and room for a brand. Its
-            audience, personality, message, and visual direction are still yours
-            to decide.
+            An everyday essential with a timeless look. EVERTHREAD keeps things
+            simple with thoughtful design and clear product information, so you
+            can make a more informed choice.
           </p>
+
+          <p class="muted product-description">
+            We won't call it eco-friendly or perfect. We'll tell you what it is,
+            clearly.
+          </p>
+
           <div class="price-row">
             <p class="price">$28 <span>USD</span></p>
             <span class="micro-label">Fictional demo price</span>
           </div>
+
           <form id="product-form" class="product-form" novalidate>
             <fieldset aria-describedby="size-help size-error">
               <legend>Choose a size</legend>
+
               <p id="size-help" class="field-help">
                 Demo sizes: S, M, L, and XL.
               </p>
+
               <div class="size-options">
-                <label class="size-option"
-                  ><input type="radio" name="size" value="S" /><span
-                    >S</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="M" /><span
-                    >M</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="L" /><span
-                    >L</span
-                  ></label
-                >
-                <label class="size-option"
-                  ><input type="radio" name="size" value="XL" /><span
-                    >XL</span
-                  ></label
-                >
+                <label class="size-option">
+                  <input type="radio" name="size" value="S" />
+                  <span>S</span>
+                </label>
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="M" />
+                  <span>M</span>
+                </label>
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="L" />
+                  <span>L</span>
+                </label>
+
+                <label class="size-option">
+                  <input type="radio" name="size" value="XL" />
+                  <span>XL</span>
+                </label>
               </div>
+
               <p id="size-error" class="field-error" role="alert" hidden>
                 Choose a size before adding the shirt to your demo bag.
               </p>
             </fieldset>
+
             <button class="button button-primary add-button" type="submit">
               Add to demo bag <span aria-hidden="true">↗</span>
             </button>
           </form>
+
           <p class="demo-disclaimer">
-            A classroom interaction, using fictional product data. No order,
+            Classroom demonstration using fictional product data. No order,
             payment, or personal information is collected.
           </p>
+
           <dl class="product-facts">
             <div>
               <dt>Color</dt>
               <dd>White</dd>
             </div>
+
             <div>
-              <dt>Brand identity</dt>
-              <dd>Not decided yet</dd>
+              <dt>Brand</dt>
+              <dd>EVERTHREAD</dd>
             </div>
+
+            <div>
+              <dt>Design direction</dt>
+              <dd>Timeless and minimal</dd>
+            </div>
+
             <div>
               <dt>Product claims</dt>
-              <dd>None supplied</dd>
+              <dd>No sourcing claims supplied</dd>
+            </div>
+
+            <div>
+              <dt>Care tip</dt>
+              <dd>
+                Keep whites white: wash cold with similar colors and skip high
+                heat in the dryer.
+              </dd>
             </div>
           </dl>
         </div>
@@ -145,9 +186,10 @@
         aria-labelledby="bag-title"
       >
         <div>
-          <p class="eyebrow">A small working interaction</p>
+          <p class="eyebrow">A simpler shopping experience</p>
           <h2 id="bag-title">Your demo bag.</h2>
         </div>
+
         <div class="bag-details">
           <p
             id="bag-status"
@@ -158,10 +200,13 @@
           >
             Your demo bag is empty. Choose a size to try it.
           </p>
+
           <ul id="bag-items" class="bag-items"></ul>
+
           <button id="clear-bag" class="text-button" type="button" disabled>
             Empty demo bag
           </button>
+
           <p class="field-help">
             The bag resets when this page reloads. There is no checkout.
           </p>
@@ -169,30 +214,38 @@
       </section>
 
       <section class="starter-next wrap" aria-labelledby="next-title">
-        <p class="eyebrow">For the person building this site</p>
-        <h2 id="next-title">The shirt stays.<br />The story is your work.</h2>
+        <p class="eyebrow">The EVERTHREAD philosophy</p>
+
+        <h2 id="next-title">Less noise.<br />More meaning.</h2>
+
         <div>
           <p>
-            Choose who this is for, decide what the brand should express, and
-            make those choices visible. Keep the storefront and its
-            <a href="styleguide.html">live style guide</a> in sync.
+            We believe everyday essentials should be easy to understand. Our
+            approach is thoughtful, honest, and minimal. Explore the ideas
+            behind our visual identity and brand voice in the
+            <a href="styleguide.html">EVERTHREAD style guide</a>.
           </p>
-          <a class="button button-secondary" href="studio.html"
-            >See the studio brief <span aria-hidden="true">↗</span></a
-          >
+
+          <a class="button button-secondary" href="styleguide.html">
+            Explore the style guide
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer wrap">
       <p>
-        IS117 Brand Studio <span class="footer-separator"> / </span> Neutral
-        starter
+        EVERTHREAD
+        <span class="footer-separator"> / </span>
+        Everyday essentials
       </p>
-      <p class="footer-tagline">Fictional product. Real design decisions.</p>
-      <a href="https://github.com/kaw393939/is117-brand-studio#readme"
-        >Project README <span aria-hidden="true">↗</span></a
-      >
+
+      <p class="footer-tagline">Less noise. More meaning.</p>
+
+      <a href="https://github.com/kharelrija/is117-brand-studio">
+        Project repository <span aria-hidden="true">↗</span>
+      </a>
     </footer>
   </body>
 </html>

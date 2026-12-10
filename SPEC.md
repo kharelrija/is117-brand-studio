@@ -1,90 +1,108 @@
 # Brand Studio decisions
 
-This is the durable agreement between the learner and agent. Keep it concise and update it only with agreed choices or actual evidence. `Not chosen yet` is a valid status. Persona cards are hypotheses unless supported by real research.
+This is the durable agreement between the learner and agent. Keep it concise and update it only with agreed choices or actual evidence. Persona cards are hypotheses unless supported by real research.
 
-[LEARNING.md](LEARNING.md) holds the short, reviewable record of learner explanations and help received. Keep the brand decisions and implementation evidence here; link rather than duplicate them.
+[LEARNING.md](LEARNING.md) holds the short, reviewable record of learner explanations and help received. Keep brand decisions and implementation evidence here; link rather than duplicate them.
 
 ## Current stage
 
-- Stage: Baseline ready to try; brand decisions pending.
+- Stage: Brand implementation in progress; final automated checks passed.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+- Status: Brand direction approved; implementation underway.
+- Next small decision: Complete the design comparison and ethical persuasion requirements, then review the finished project.
 
 ## Product boundary
 
-The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. No real orders, payment, accounts, or persistence. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
+The product is the same white T-shirt throughout the comparison. The storefront offers a size selector and temporary demo bag. No real orders, payment, accounts, or persistence.
+
+Keep product facts stable between directions. Do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
 
 ## Audience hypotheses
 
-The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
+The primary need guides the page. The secondary card provides a contrasting need to check that same page. Both remain hypotheses, not validated customer research.
 
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
+| Tiny card                             | Primary audience                                                       | Secondary audience                                                             |
+| ------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Person in a concrete situation        | A shopper looking online for an everyday white T-shirt.                | A college student shopping for a versatile basic on a limited clothing budget. |
+| Goal or meaning they seek             | Find a timeless everyday basic and understand what the product offers. | Find an everyday item that offers reasonable value.                            |
+| Concern before choosing               | Vague sustainability claims and unclear product information.           | Whether the product details and price make sense for their budget.             |
+| What the page should help them decide | Whether the product fits their needs using clear, honest information.  | Whether the product is worth considering based on the available information.   |
+| Evidence or assumption                | Assumption; not validated                                              | Assumption; not validated                                                      |
 
 ## Early brand brief
 
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
-| Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
-| Learner's predicted audience effect      | Not chosen yet |
+| Decision                            | Agreement                                                                                                                                        |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Brand name                          | EVERTHREAD                                                                                                                                       |
+| One-sentence promise                | EVERTHREAD makes choosing everyday essentials simpler through timeless design and clear, honest product information.                             |
+| Primary archetype                   | The Sage                                                                                                                                         |
+| Three voice traits                  | Thoughtful, honest, minimal                                                                                                                      |
+| One example line in this voice      | “Less noise. More meaning. Everyday essentials made simple.”                                                                                     |
+| Learner's predicted audience effect | Clear product information and restrained claims may help visitors feel more informed and confident. This is a prediction, not a measured result. |
 
 ## Visual decision
 
-Compare two small hero previews before building the whole page. Hold the product, headline, supporting copy, and action identical. Use specific real design references and annotate visual choices, intended effect, and risk.
+The selected visual direction is Modernist because it best matches EVERTHREAD's thoughtful, honest, and minimal personality.
 
-A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
+The design should use a clear grid, functional hierarchy, restrained typography, and purposeful spacing. The intended effect is a calm, easy-to-understand shopping experience. A risk is that the design may appear too plain or generic.
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+| Item                                              | Agreement or evidence                                                                                                                                                                                                          |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Shared headline / support / action                | Brand message: “Less noise. More meaning. Everyday essentials made simple.”                                                                                                                                                    |
+| Modernist preview, reference, and annotations     | Modernist direction selected. Grid, hierarchy, and restrained typography are reflected in the implementation. Specific reference comparison and annotations still pending.                                                     |
+| Postmodernist preview, reference, and annotations | Alternative direction considered. Layering, contrast, and expressive typography are described in the studio page. Specific reference comparison and annotations still pending.                                                 |
+| Chosen direction and reason                       | Modernist — best matches EVERTHREAD's thoughtful, honest, and minimal personality.                                                                                                                                             |
+| Original SVG logo                                 | EVERTHREAD serif wordmark; deep olive lettering; no decorative symbol.                                                                                                                                                         |
+| Monochrome and small-size variants                | Same SVG is used for the small-size and monochrome presentations in the style guide.                                                                                                                                           |
+| Logo review at actual use size                    | Reviewed in the storefront header.                                                                                                                                                                                             |
+| Shared palette, typography, spacing, and assets   | Warm ivory `#F7F5EF`, deep olive `#394333`, muted olive `#B0B39A`, soft neutral `#EAE9DF`, muted gray `#62685F`; Georgia serif display typography and system sans-serif body typography. Shared stylesheet and wordmark asset. |
 
 ## Ethical persuasion
 
-Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone. Required size selection or validation alone does not establish consistency. Do not invent social proof, scarcity, authority, or product facts.
+Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
+Learner-chosen applications. Do not count required size selection or validation by itself as a persuasion principle.
+
+| Principle   | Actual copy or interaction                                                                                           | Visitor benefit / factual support                                                                                                                                        |
+| ----------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Reciprocity | "Care tip" in the product facts: "Keep whites white: wash cold with similar colors and skip high heat in the dryer." | Free, practical advice that is useful whether or not the visitor adds the shirt. It is general laundry guidance, not a claim about this shirt's fabric.                  |
+| Liking      | Product copy: "We won't call it eco-friendly or perfect. We'll tell you what it is, clearly."                        | The primary shopper distrusts vague sustainability claims. Stating what EVERTHREAD will not claim matches their values and builds trust they can check against the page. |
+
+Do not invent social proof, scarcity, authority, or product facts.
 
 ## BRAND-001 — first branded storefront and live style guide
 
-**Scope:** turn the working neutral storefront into the chosen brand's first coherent page. Keep the existing size selector and demo bag usable. Do not add checkout or all future features.
+**Scope:** Turn the working neutral storefront into EVERTHREAD's first coherent branded page. Keep the existing size selector and demo bag usable. Do not add checkout or unrelated future features.
 
-Keep when:
+### Implementation progress
+
+- EVERTHREAD wordmark created as an original SVG.
+- Shared color and typography tokens updated in `public/styles.css`.
+- Storefront branding and product-page messaging updated in `public/index.html`.
+- Live style guide updated in `public/styleguide.html`.
+- Studio page updated in `public/studio.html`.
+- Navigation logo size adjusted through the shared `.wordmark` CSS rule.
+- Existing demo-bag and size-selection functionality retained in the HTML.
+
+### Keep when
 
 - The learner has chosen the audience hypotheses, brief, visual direction, and logo; the page visibly expresses those choices.
-- Two annotated hero directions compare modernist/postmodernist thinking with the same content and real source links.
-- The selected SVG logo works at small size and in one color; the presentations may share one asset.
-- The storefront and live style guide share CSS variables, typography, components, and assets; they do not drift into separate identities.
+- Two annotated hero directions compare Modernist and Postmodernist thinking using the same content and real source links.
+- The selected SVG logo works at small size and in one color.
+- The storefront and live style guide share CSS variables, typography, components, and assets.
 - Two ethical persuasion applications are visible and their claims are supportable.
-- Prepared checks pass, the agent has reviewed the slice and discussed one actual check, and the learner has reported a browser impression plus keyboard/mobile observations.
-- The issue, branch, commit, and PR explain this feature in the learner's repository; agreed decisions and actual evidence are saved here. The learner has approved keeping and merging the change, and the merge into `main` is verified. Publishing is a separate choice.
+- Prepared checks pass, the agent has reviewed the slice and discussed one actual check, and the learner has reported a browser impression plus keyboard and mobile observations.
+- The issue, branch, commit, and PR explain this feature in the learner's repository.
+- Agreed decisions and actual evidence are saved here.
+- The learner approves keeping and merging the change, and the merge into `main` is verified. Publishing is a separate choice.
 
 ## Evidence
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
-| BRAND-001 | Not changed yet | Not created yet | Not run yet; learner observations pending |
+| Spec ID   | Files                                                                                                                                            | Issue / PR                                                                 | Actual checks and observations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BRAND-001 | `public/index.html`, `public/styleguide.html`, `public/studio.html`, `public/styles.css`, `public/assets/wordmark.svg`, `LEARNING.md`, `SPEC.md` | GitHub Issue #1; feature branch `feature/brand-001-everthread`; PR pending | Final branded checks passed: formatting, lint, 7 server tests, and 10 browser tests. A failing development test revealed a broken shirt SVG and a stock photo of another company's shirt; both were restored to the original asset and the test then passed. Learner's phone view (iPhone 16 Pro Max, 440 × 956): single column, shirt above text, nav moves under the logo, text readable, no sideways scrolling, demo bag count worked. On a phone the image and large headline fill the first screen, so price and sizes need a scroll; learner kept this because the page reads clearly and the calm layout fits the brand. |
 
 ## Later
 
