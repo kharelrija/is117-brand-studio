@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Saved EVERTHREAD demo orders in this browser."
+    />
+    <title>Order history — EVERTHREAD</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="project.css" />
+    <script src="checkout.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a
+        class="brand-link"
+        href="index.html"
+        aria-label="EVERTHREAD storefront home"
+      >
+        <img
+          class="wordmark"
+          src="assets/wordmark.svg"
+          alt="EVERTHREAD"
+          width="210"
+          height="31"
+        />
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Shop</a
+        ><a class="nav-link" href="project.html">Project</a
+        ><a class="nav-link" href="research.html">Research</a
+        ><a class="nav-link" href="plan.html">Plan</a
+        ><a class="nav-link" href="build.html">Build A/B</a
+        ><a class="nav-link" href="improve.html">Improve</a>
+      </nav>
+      <a class="bag-link" href="orders.html" aria-label="Saved demo orders"
+        >Orders <span id="bag-count" class="bag-count">0</span></a
+      >
+    </header>
+    <main id="main">
+      <article class="doc wrap">
+        <p class="eyebrow">Saved in this browser</p>
+        <h1>Order history.</h1>
+        <p class="lede">
+          Demo orders from <a href="shop-a.html">Version A</a> and
+          <a href="shop-b.html">Version B</a> are saved in this browser's local
+          storage, so they're still here after you reload. Nothing is sent to a
+          server.
+        </p>
+        <div class="order-search">
+          <div class="field">
+            <label for="find-reference">Find by reference</label
+            ><input
+              id="find-reference"
+              type="text"
+              autocomplete="off"
+              placeholder="ET-…"
+            />
+          </div>
+          <button id="clear-history" class="text-button" type="button" disabled>
+            Clear demo order history
+          </button>
+        </div>
+        <p id="history-status" role="status" aria-live="polite"></p>
+        <div class="table-scroll">
+          <table>
+            <caption class="muted">
+              Newest first
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Reference</th>
+                <th scope="col">Size × qty</th>
+                <th scope="col">Total</th>
+                <th scope="col">Version</th>
+                <th scope="col">Placed</th>
+              </tr>
+            </thead>
+            <tbody id="order-list"></tbody>
+          </table>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer wrap">
+      <p>
+        EVERTHREAD <span class="footer-separator"> / </span> IS117 T-shirt
+        project
+      </p>
+      <p class="footer-tagline">Classroom demo. No real orders or payments.</p>
+      <a href="https://github.com/kharelrija/is117-brand-studio"
+        >Project repository <span aria-hidden="true">↗</span></a
+      >
+    </footer>
+  </body>
+</html>
