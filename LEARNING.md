@@ -8,18 +8,18 @@ AI-assisted project record, not a transcript or grade. This file is public, so t
 
 ## Student-approved decisions
 
-| Checkpoint        | Student contribution                                                                                                          |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Brand name        | Student approved — EVERTHREAD.                                                                                                |
-| Brand promise     | Student approved — makes choosing everyday essentials simpler through timeless design and clear, honest product information.  |
-| Primary archetype | Student approved — The Sage.                                                                                                  |
-| Voice traits      | Student approved — thoughtful, honest, minimal.                                                                               |
-| Brand line        | Student approved — “Less noise. More meaning. Everyday essentials made simple.”                                               |
-| Audience          | Student approved the two persona hypotheses. These have not been validated through customer research.                         |
-| Visual direction  | Student selected Modernist because it best matches EVERTHREAD's thoughtful, honest, and minimal personality.                  |
-| Logo direction    | Student approved a simple and chic wordmark without a decorative symbol.                                                      |
-| Persuasion        | Student chose a reciprocity care tip and liking copy (“We won't call it eco-friendly or perfect”), for trust through honesty. |
-| Phone layout      | Student kept the large image and headline on phones because the page reads clearly and the calm layout fits the brand.        |
+| Checkpoint        | Student contribution                                                                                                                                                                                                                               |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Brand name        | Student approved — EVERTHREAD.                                                                                                                                                                                                                     |
+| Brand promise     | Student approved — makes choosing everyday essentials simpler through timeless design and clear, honest product information.                                                                                                                       |
+| Primary archetype | Student approved — The Sage.                                                                                                                                                                                                                       |
+| Voice traits      | Student approved — thoughtful, honest, minimal.                                                                                                                                                                                                    |
+| Brand line        | Student approved — “Less noise. More meaning. Everyday essentials made simple.”                                                                                                                                                                    |
+| Audience          | Student approved the two persona hypotheses. These have not been validated through customer research.                                                                                                                                              |
+| Visual direction  | Student selected Modernist because it best matches EVERTHREAD's thoughtful, honest, and minimal personality.                                                                                                                                       |
+| Logo direction    | Student approved a simple and chic wordmark without a decorative symbol.                                                                                                                                                                           |
+| Persuasion        | Student chose a reciprocity care tip and liking copy (“No big promises. Just a plain white tee, described honestly.”), for trust through honesty. The learner later softened this line from an earlier “We won't call it eco-friendly or perfect.” |
+| Phone layout      | Student kept the large image and headline on phones because the page reads clearly and the calm layout fits the brand.                                                                                                                             |
 
 ## Checks and observations
 
@@ -33,6 +33,10 @@ AI-assisted project record, not a transcript or grade. This file is public, so t
 
 - On December 7, an AI coach helped draft persona descriptions, brand messaging, visual direction ideas, logo concepts, and the first branded pages. The student reviewed and approved the decisions above.
 - On December 9, Claude (Anthropic) helped the learner recover unpushed work, diagnose the failing test, offer persuasion options the learner chose from, record the learner's observations in SPEC.md, open the PR in the correct repository, and publish to GitHub Pages.
+
+## Product image
+
+- The learner wanted a more realistic, premium look and supplied an AI-generated product image of a plain white tee. It is labeled on the page as AI-generated, and the page states that the pictured “100% cotton” label text is illustrative only. A stock photo showing another brand's label was rejected as misleading.
 
 ## References
 

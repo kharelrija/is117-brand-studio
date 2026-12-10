@@ -9,7 +9,9 @@
   const bagStatus = document.querySelector("#bag-status");
   const bagItems = document.querySelector("#bag-items");
   const clearBag = document.querySelector("#clear-bag");
+  const bagTotal = document.querySelector("#bag-total");
   const sizes = ["S", "M", "L", "XL"];
+  const price = 28;
   const bag = [];
 
   const renderBag = () => {
@@ -20,9 +22,13 @@
       const quantity = bag.filter((item) => item === size).length;
       if (!quantity) return;
       const item = document.createElement("li");
-      item.textContent = `White T-shirt · Size ${size} · Quantity ${quantity}`;
+      item.textContent = `White T-shirt · Size ${size} · Quantity ${quantity} · $${quantity * price}`;
       bagItems.append(item);
     });
+    if (bagTotal) {
+      bagTotal.hidden = bag.length === 0;
+      bagTotal.textContent = `Demo total: $${bag.length * price} USD (fictional price, no checkout)`;
+    }
   };
 
   form.addEventListener("submit", (event) => {
@@ -41,7 +47,7 @@
     bag.push(selected.value);
     renderBag();
     const itemWord = bag.length === 1 ? "item" : "items";
-    bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your demo bag has ${bag.length} ${itemWord}.`;
+    bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your demo bag has ${bag.length} ${itemWord}, totaling $${bag.length * price}.`;
   });
 
   form.addEventListener("change", () => {

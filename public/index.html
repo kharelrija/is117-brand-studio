@@ -63,17 +63,23 @@
           </div>
 
           <img
-            class="shirt-image"
-            src="assets/white-shirt.svg"
-            alt="White short-sleeved T-shirt"
-            width="800"
-            height="880"
+            class="shirt-image shirt-photo"
+            src="assets/everyday-tee.jpg"
+            alt="AI-generated product image of a plain white crew-neck T-shirt with an EVERTHREAD neck label"
+            width="1200"
+            height="1097"
             fetchpriority="high"
           />
 
           <div class="image-caption">
-            <span>Thoughtful design. Everyday simplicity.</span>
-            <span aria-hidden="true">↙</span>
+            <span class="ai-note">AI-generated image</span>
+            <img
+              class="shirt-sketch"
+              src="assets/white-shirt.svg"
+              alt="Flat sketch of the same plain white T-shirt"
+              width="800"
+              height="880"
+            />
           </div>
         </div>
 
@@ -85,8 +91,6 @@
 
           <h1 id="product-title">The Everyday<br />Tee.</h1>
 
-          <p class="product-intro">Less noise. More meaning.</p>
-
           <p class="muted product-description">
             An everyday essential with a timeless look. EVERTHREAD keeps things
             simple with thoughtful design and clear product information, so you
@@ -94,8 +98,7 @@
           </p>
 
           <p class="muted product-description">
-            We won't call it eco-friendly or perfect. We'll tell you what it is,
-            clearly.
+            No big promises. Just a plain white tee, described honestly.
           </p>
 
           <div class="price-row">
@@ -166,7 +169,10 @@
 
             <div>
               <dt>Product claims</dt>
-              <dd>No sourcing claims supplied</dd>
+              <dd>
+                No sourcing or fabric claims supplied. The "100% cotton" text on
+                the pictured label is illustrative only.
+              </dd>
             </div>
 
             <div>
@@ -202,6 +208,8 @@
           </p>
 
           <ul id="bag-items" class="bag-items"></ul>
+
+          <p id="bag-total" class="bag-message" hidden></p>
 
           <button id="clear-bag" class="text-button" type="button" disabled>
             Empty demo bag
