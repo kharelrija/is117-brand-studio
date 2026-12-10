@@ -1,38 +1,39 @@
 # Conversation evidence
 
-AI-assisted project record, not a transcript or grade. This file may be public, so review it before committing or pushing.
+AI-assisted project record, not a transcript or grade. This file is public, so the learner reviewed it before committing.
 
-- **Feature:** BRAND-001 — in progress
-- **Date:** December 7, 2026
-- **Review status:** Student-approved decisions recorded. Website observations and final test interpretation are pending.
+- **Feature:** BRAND-001 — merged in [PR #2](https://github.com/kharelrija/is117-brand-studio/pull/2), closing Issue #1
+- **Dates:** December 7 and December 9, 2026
+- **Review status:** Learner reviewed this record for accuracy.
 
 ## Student-approved decisions
 
-| Checkpoint        | Student contribution                                                                                                         |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Brand name        | Student approved — EVERTHREAD.                                                                                               |
-| Brand promise     | Student approved — makes choosing everyday essentials simpler through timeless design and clear, honest product information. |
-| Primary archetype | Student approved — The Sage.                                                                                                 |
-| Voice traits      | Student approved — thoughtful, honest, minimal.                                                                              |
-| Brand line        | Student approved — “Less noise. More meaning. Everyday essentials made simple.”                                              |
-| Audience          | Student approved the two persona hypotheses. These have not been validated through customer research.                        |
-| Visual direction  | Student selected Modernist because it best matches EVERTHREAD's thoughtful, honest, and minimal personality.                 |
-| Logo direction    | Student approved a simple and chic wordmark without a decorative symbol.                                                     |
+| Checkpoint        | Student contribution                                                                                                          |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Brand name        | Student approved — EVERTHREAD.                                                                                                |
+| Brand promise     | Student approved — makes choosing everyday essentials simpler through timeless design and clear, honest product information.  |
+| Primary archetype | Student approved — The Sage.                                                                                                  |
+| Voice traits      | Student approved — thoughtful, honest, minimal.                                                                               |
+| Brand line        | Student approved — “Less noise. More meaning. Everyday essentials made simple.”                                               |
+| Audience          | Student approved the two persona hypotheses. These have not been validated through customer research.                         |
+| Visual direction  | Student selected Modernist because it best matches EVERTHREAD's thoughtful, honest, and minimal personality.                  |
+| Logo direction    | Student approved a simple and chic wordmark without a decorative symbol.                                                      |
+| Persuasion        | Student chose a reciprocity care tip and liking copy (“We won't call it eco-friendly or perfect”), for trust through honesty. |
+| Phone layout      | Student kept the large image and headline on phones because the page reads clearly and the calm layout fits the brand.        |
 
-## AI assistance and evidence
+## Checks and observations
 
-- AI helped draft persona descriptions, brand messaging, visual direction ideas, and logo concepts.
-- Student reviewed and approved the decisions recorded above.
-- The learner reported that baseline `npm run check` passed before branding changes: 7 server tests and 10 browser tests passed.
-- The baseline checks do not prove the branded website works or establish full accessibility.
-- GitHub Issue #1 was created for BRAND-001.
-- Feature branch: `feature/brand-001-everthread`.
+- `npm run check` passed: formatting, lint, 7 server tests, and 10 browser tests.
+- One actual test: the development test failed because the storefront no longer used the local `assets/white-shirt.svg`. That revealed a broken SVG and a stock photo of another company's shirt. The learner restored the original asset, and the test passed. This shows the page uses its own honest illustration; it does not prove customer demand or full accessibility.
+- Learner's phone view (iPhone 16 Pro Max): single column, readable, no sideways scrolling, demo bag worked.
+- Learner's keyboard check: a visible focus outline moved with Tab, and a size could be chosen and added with Enter.
+- The learner also found that the studio page styles had been accidentally cut, and restored them from Git history.
+
+## AI assistance
+
+- On December 7, an AI coach helped draft persona descriptions, brand messaging, visual direction ideas, logo concepts, and the first branded pages. The student reviewed and approved the decisions above.
+- On December 9, Claude (Anthropic) helped the learner recover unpushed work, diagnose the failing test, offer persuasion options the learner chose from, record the learner's observations in SPEC.md, open the PR in the correct repository, and publish to GitHub Pages.
 
 ## Still pending
 
-- Review the finished branded website in the browser.
-- Record actual browser and mobile observations.
-- Interpret the results of the final tests.
-- Decide whether to keep or revise the design.
-
-**Next step:** Create the EVERTHREAD wordmark and apply the approved brand identity.
+- Add real reference links for the Modernist and Postmodernist previews.
